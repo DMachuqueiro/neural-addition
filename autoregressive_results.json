@@ -1,0 +1,16 @@
+{
+  "checkpoint": "outputs\\rnn\\2digits\\best_model.pt",
+  "best_epoch": 59,
+  "split": "validation_used_for_checkpoint_selection",
+  "max_operand_digits": 2,
+  "seq_max_len": 10,
+  "output_max_len": 4,
+  "device": "cpu",
+  "examples": 638,
+  "correct_with_eos": 587,
+  "exact_match_with_eos_accuracy": 0.9200626959247649,
+  "missing_eos": 0,
+  "invalid_answers": 0,
+  "elapsed_prediction_seconds": 0.6857398999854922,
+  "teacher_forcing_answer_token_accuracy": 0.9743935309973046
+}

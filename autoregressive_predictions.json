@@ -1,0 +1,5829 @@
+{
+  "custom": [
+    {
+      "problem": "1+1=",
+      "expected": "2",
+      "answer": "12",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "5+3=",
+      "expected": "8",
+      "answer": "10",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "12+34=",
+      "expected": "46",
+      "answer": "46",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "5+6=",
+      "expected": "11",
+      "answer": "10",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "99+1=",
+      "expected": "100",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "42+17=",
+      "expected": "59",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "8+9=",
+      "expected": "17",
+      "answer": "17",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "0+0=",
+      "expected": "0",
+      "answer": "10",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "99+99=",
+      "expected": "198",
+      "answer": "198",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    }
+  ],
+  "validation": [
+    {
+      "problem": "2+67=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "80+9=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "12+52=",
+      "expected": "64",
+      "answer": "64",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "8+70=",
+      "expected": "78",
+      "answer": "78",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "86+30=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "6+7=",
+      "expected": "13",
+      "answer": "14",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "26+51=",
+      "expected": "77",
+      "answer": "77",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "51+68=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+65=",
+      "expected": "141",
+      "answer": "141",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+13=",
+      "expected": "15",
+      "answer": "14",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "79+27=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "11+44=",
+      "expected": "55",
+      "answer": "55",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "75+12=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "10+49=",
+      "expected": "59",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "93+52=",
+      "expected": "145",
+      "answer": "145",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "11+3=",
+      "expected": "14",
+      "answer": "14",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "41+44=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "75+65=",
+      "expected": "140",
+      "answer": "140",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "12+72=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "22+31=",
+      "expected": "53",
+      "answer": "53",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "96+14=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "42+68=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+22=",
+      "expected": "24",
+      "answer": "24",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "48+79=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+24=",
+      "expected": "82",
+      "answer": "82",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "91+6=",
+      "expected": "97",
+      "answer": "97",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "89+1=",
+      "expected": "90",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "66+33=",
+      "expected": "99",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "13+52=",
+      "expected": "65",
+      "answer": "65",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "4+90=",
+      "expected": "94",
+      "answer": "94",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "24+1=",
+      "expected": "25",
+      "answer": "33",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "30+13=",
+      "expected": "43",
+      "answer": "43",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "27+57=",
+      "expected": "84",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "26+16=",
+      "expected": "42",
+      "answer": "42",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "25+92=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+92=",
+      "expected": "168",
+      "answer": "168",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "96+6=",
+      "expected": "102",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": false
+    },
+    {
+      "problem": "93+99=",
+      "expected": "192",
+      "answer": "192",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+88=",
+      "expected": "172",
+      "answer": "172",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "62+68=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "77+53=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "98+95=",
+      "expected": "193",
+      "answer": "193",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "34+30=",
+      "expected": "64",
+      "answer": "64",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "48+99=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "43+72=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "35+81=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "26+33=",
+      "expected": "59",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "4+21=",
+      "expected": "25",
+      "answer": "25",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+27=",
+      "expected": "74",
+      "answer": "74",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "44+10=",
+      "expected": "54",
+      "answer": "54",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "27+71=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+5=",
+      "expected": "52",
+      "answer": "52",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "74+60=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "62+72=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "95+90=",
+      "expected": "185",
+      "answer": "185",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "75+67=",
+      "expected": "142",
+      "answer": "142",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "74+24=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "92+82=",
+      "expected": "174",
+      "answer": "174",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "38+10=",
+      "expected": "48",
+      "answer": "48",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "23+46=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "32+80=",
+      "expected": "112",
+      "answer": "112",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "20+0=",
+      "expected": "20",
+      "answer": "20",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "7+72=",
+      "expected": "79",
+      "answer": "79",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "58+51=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "64+35=",
+      "expected": "99",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "54+36=",
+      "expected": "90",
+      "answer": "90",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "18+51=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "95+36=",
+      "expected": "131",
+      "answer": "131",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "1+88=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "60+5=",
+      "expected": "65",
+      "answer": "65",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "16+66=",
+      "expected": "82",
+      "answer": "82",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "22+42=",
+      "expected": "64",
+      "answer": "64",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "72+59=",
+      "expected": "131",
+      "answer": "131",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+70=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "21+77=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "87+64=",
+      "expected": "151",
+      "answer": "151",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "94+89=",
+      "expected": "183",
+      "answer": "183",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "36+81=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+59=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "44+77=",
+      "expected": "121",
+      "answer": "121",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+11=",
+      "expected": "13",
+      "answer": "13",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "2+16=",
+      "expected": "18",
+      "answer": "18",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "35+54=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "91+60=",
+      "expected": "151",
+      "answer": "151",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "94+56=",
+      "expected": "150",
+      "answer": "150",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "62+47=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "45+39=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "97+69=",
+      "expected": "166",
+      "answer": "166",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "9+54=",
+      "expected": "63",
+      "answer": "63",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "45+1=",
+      "expected": "46",
+      "answer": "46",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "21+39=",
+      "expected": "60",
+      "answer": "60",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "62+94=",
+      "expected": "156",
+      "answer": "156",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "96+40=",
+      "expected": "136",
+      "answer": "136",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "35+33=",
+      "expected": "68",
+      "answer": "68",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "50+37=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "43+97=",
+      "expected": "140",
+      "answer": "140",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "25+21=",
+      "expected": "46",
+      "answer": "46",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "83+41=",
+      "expected": "124",
+      "answer": "124",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "85+76=",
+      "expected": "161",
+      "answer": "161",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "4+7=",
+      "expected": "11",
+      "answer": "10",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "16+40=",
+      "expected": "56",
+      "answer": "56",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "91+3=",
+      "expected": "94",
+      "answer": "94",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "50+63=",
+      "expected": "113",
+      "answer": "113",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "77+19=",
+      "expected": "96",
+      "answer": "96",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "77+41=",
+      "expected": "118",
+      "answer": "118",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "16+78=",
+      "expected": "94",
+      "answer": "94",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "75+41=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "40+96=",
+      "expected": "136",
+      "answer": "136",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "73+86=",
+      "expected": "159",
+      "answer": "159",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "86+49=",
+      "expected": "135",
+      "answer": "135",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+27=",
+      "expected": "29",
+      "answer": "30",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "68+58=",
+      "expected": "126",
+      "answer": "126",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "45+19=",
+      "expected": "64",
+      "answer": "64",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "68+82=",
+      "expected": "150",
+      "answer": "150",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "1+54=",
+      "expected": "55",
+      "answer": "55",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "79+61=",
+      "expected": "140",
+      "answer": "140",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+37=",
+      "expected": "121",
+      "answer": "121",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "23+88=",
+      "expected": "111",
+      "answer": "111",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "97+68=",
+      "expected": "165",
+      "answer": "165",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "83+18=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "83+60=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "18+55=",
+      "expected": "73",
+      "answer": "73",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "46+82=",
+      "expected": "128",
+      "answer": "128",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "88+4=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "12+6=",
+      "expected": "18",
+      "answer": "20",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "32+5=",
+      "expected": "37",
+      "answer": "36",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "48+11=",
+      "expected": "59",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "28+50=",
+      "expected": "78",
+      "answer": "78",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+43=",
+      "expected": "90",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "82+74=",
+      "expected": "156",
+      "answer": "156",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "19+35=",
+      "expected": "54",
+      "answer": "54",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "5+96=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "49+45=",
+      "expected": "94",
+      "answer": "94",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "99+10=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "53+69=",
+      "expected": "122",
+      "answer": "122",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "48+82=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "88+73=",
+      "expected": "161",
+      "answer": "161",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "72+45=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "78+97=",
+      "expected": "175",
+      "answer": "175",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "23+64=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "83+61=",
+      "expected": "144",
+      "answer": "144",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+53=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "9+18=",
+      "expected": "27",
+      "answer": "28",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "12+70=",
+      "expected": "82",
+      "answer": "82",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "96+52=",
+      "expected": "148",
+      "answer": "148",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "81+50=",
+      "expected": "131",
+      "answer": "131",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "38+44=",
+      "expected": "82",
+      "answer": "82",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "88+55=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+19=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "40+20=",
+      "expected": "60",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "59+56=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "25+94=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "19+96=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+13=",
+      "expected": "97",
+      "answer": "97",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "8+66=",
+      "expected": "74",
+      "answer": "74",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "73+37=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "18+45=",
+      "expected": "63",
+      "answer": "63",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "35+13=",
+      "expected": "48",
+      "answer": "48",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "70+73=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "28+67=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "59+45=",
+      "expected": "104",
+      "answer": "104",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "25+34=",
+      "expected": "59",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "23+12=",
+      "expected": "35",
+      "answer": "35",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "35+98=",
+      "expected": "133",
+      "answer": "133",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "36+59=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "14+14=",
+      "expected": "28",
+      "answer": "28",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "74+50=",
+      "expected": "124",
+      "answer": "124",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "48+80=",
+      "expected": "128",
+      "answer": "128",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "82+89=",
+      "expected": "171",
+      "answer": "171",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "78+90=",
+      "expected": "168",
+      "answer": "168",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "87+99=",
+      "expected": "186",
+      "answer": "186",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "36+49=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "96+91=",
+      "expected": "187",
+      "answer": "187",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "24+83=",
+      "expected": "107",
+      "answer": "107",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+71=",
+      "expected": "155",
+      "answer": "155",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "17+20=",
+      "expected": "37",
+      "answer": "37",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "29+31=",
+      "expected": "60",
+      "answer": "50",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "7+28=",
+      "expected": "35",
+      "answer": "35",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "83+9=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "86+69=",
+      "expected": "155",
+      "answer": "155",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "6+54=",
+      "expected": "60",
+      "answer": "60",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "50+47=",
+      "expected": "97",
+      "answer": "97",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "28+42=",
+      "expected": "70",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "91+24=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+96=",
+      "expected": "172",
+      "answer": "172",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "54+73=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "53+62=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "17+96=",
+      "expected": "113",
+      "answer": "113",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "29+84=",
+      "expected": "113",
+      "answer": "113",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "15+32=",
+      "expected": "47",
+      "answer": "47",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "6+45=",
+      "expected": "51",
+      "answer": "51",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "63+91=",
+      "expected": "154",
+      "answer": "154",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "14+74=",
+      "expected": "88",
+      "answer": "88",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "71+80=",
+      "expected": "151",
+      "answer": "151",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "80+19=",
+      "expected": "99",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "90+38=",
+      "expected": "128",
+      "answer": "128",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "96+71=",
+      "expected": "167",
+      "answer": "167",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "4+14=",
+      "expected": "18",
+      "answer": "18",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "19+48=",
+      "expected": "67",
+      "answer": "67",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "51+61=",
+      "expected": "112",
+      "answer": "112",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "70+83=",
+      "expected": "153",
+      "answer": "153",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "27+11=",
+      "expected": "38",
+      "answer": "38",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "26+20=",
+      "expected": "46",
+      "answer": "46",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "16+94=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "37+40=",
+      "expected": "77",
+      "answer": "77",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "82+83=",
+      "expected": "165",
+      "answer": "165",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "99+66=",
+      "expected": "165",
+      "answer": "165",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "1+61=",
+      "expected": "62",
+      "answer": "62",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "90+87=",
+      "expected": "177",
+      "answer": "177",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "30+9=",
+      "expected": "39",
+      "answer": "49",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "10+52=",
+      "expected": "62",
+      "answer": "62",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "61+87=",
+      "expected": "148",
+      "answer": "148",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "80+99=",
+      "expected": "179",
+      "answer": "179",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "36+64=",
+      "expected": "100",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "64+12=",
+      "expected": "76",
+      "answer": "76",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "82+25=",
+      "expected": "107",
+      "answer": "107",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "73+42=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "70+8=",
+      "expected": "78",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "71+42=",
+      "expected": "113",
+      "answer": "113",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "93+51=",
+      "expected": "144",
+      "answer": "144",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "71+49=",
+      "expected": "120",
+      "answer": "120",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "65+93=",
+      "expected": "158",
+      "answer": "158",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "80+23=",
+      "expected": "103",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "90+45=",
+      "expected": "135",
+      "answer": "135",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "91+21=",
+      "expected": "112",
+      "answer": "112",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "55+79=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "75+20=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "70+98=",
+      "expected": "168",
+      "answer": "168",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "5+71=",
+      "expected": "76",
+      "answer": "76",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "26+97=",
+      "expected": "123",
+      "answer": "123",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "3+98=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "20+30=",
+      "expected": "50",
+      "answer": "50",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "40+61=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+59=",
+      "expected": "61",
+      "answer": "61",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "82+3=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "88+64=",
+      "expected": "152",
+      "answer": "152",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "87+11=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "25+55=",
+      "expected": "80",
+      "answer": "80",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "46+14=",
+      "expected": "60",
+      "answer": "50",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "36+99=",
+      "expected": "135",
+      "answer": "135",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "48+83=",
+      "expected": "131",
+      "answer": "131",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "93+50=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "61+1=",
+      "expected": "62",
+      "answer": "62",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "7+79=",
+      "expected": "86",
+      "answer": "86",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "96+64=",
+      "expected": "160",
+      "answer": "160",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "31+72=",
+      "expected": "103",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+13=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "98+5=",
+      "expected": "103",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "60+21=",
+      "expected": "81",
+      "answer": "81",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "46+39=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "37+54=",
+      "expected": "91",
+      "answer": "91",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "32+37=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "73+3=",
+      "expected": "76",
+      "answer": "75",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "16+22=",
+      "expected": "38",
+      "answer": "38",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "78+15=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "88+5=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "31+3=",
+      "expected": "34",
+      "answer": "34",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "20+87=",
+      "expected": "107",
+      "answer": "107",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "49+35=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "53+23=",
+      "expected": "76",
+      "answer": "76",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "10+63=",
+      "expected": "73",
+      "answer": "73",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "75+26=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "43+7=",
+      "expected": "50",
+      "answer": "50",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+44=",
+      "expected": "91",
+      "answer": "91",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "84+32=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "37+53=",
+      "expected": "90",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "46+47=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "1+27=",
+      "expected": "28",
+      "answer": "28",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "69+73=",
+      "expected": "142",
+      "answer": "142",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "17+84=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "48+4=",
+      "expected": "52",
+      "answer": "52",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+96=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "6+89=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "49+2=",
+      "expected": "51",
+      "answer": "51",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "21+17=",
+      "expected": "38",
+      "answer": "38",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "43+87=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "63+89=",
+      "expected": "152",
+      "answer": "152",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "63+98=",
+      "expected": "161",
+      "answer": "161",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "35+0=",
+      "expected": "35",
+      "answer": "35",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "55+91=",
+      "expected": "146",
+      "answer": "146",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "91+66=",
+      "expected": "157",
+      "answer": "157",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "19+98=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "36+66=",
+      "expected": "102",
+      "answer": "102",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "4+57=",
+      "expected": "61",
+      "answer": "61",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "38+2=",
+      "expected": "40",
+      "answer": "40",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "76+93=",
+      "expected": "169",
+      "answer": "169",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "28+8=",
+      "expected": "36",
+      "answer": "36",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "9+15=",
+      "expected": "24",
+      "answer": "24",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "38+46=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "3+65=",
+      "expected": "68",
+      "answer": "68",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "40+58=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "39+80=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "24+62=",
+      "expected": "86",
+      "answer": "86",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "34+96=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "99+48=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "96+63=",
+      "expected": "159",
+      "answer": "159",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "10+7=",
+      "expected": "17",
+      "answer": "23",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "3+17=",
+      "expected": "20",
+      "answer": "19",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "63+27=",
+      "expected": "90",
+      "answer": "90",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "19+72=",
+      "expected": "91",
+      "answer": "91",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "87+35=",
+      "expected": "122",
+      "answer": "122",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "91+36=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "86+23=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+39=",
+      "expected": "123",
+      "answer": "123",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "7+62=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "61+86=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "70+70=",
+      "expected": "140",
+      "answer": "140",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "47+76=",
+      "expected": "123",
+      "answer": "123",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "28+87=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "91+45=",
+      "expected": "136",
+      "answer": "136",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "73+95=",
+      "expected": "168",
+      "answer": "168",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "83+7=",
+      "expected": "90",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "73+92=",
+      "expected": "165",
+      "answer": "165",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "68+59=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "37+52=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "32+78=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "53+86=",
+      "expected": "139",
+      "answer": "139",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "19+12=",
+      "expected": "31",
+      "answer": "31",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "27+69=",
+      "expected": "96",
+      "answer": "96",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "9+62=",
+      "expected": "71",
+      "answer": "71",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "94+33=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "83+28=",
+      "expected": "111",
+      "answer": "111",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+71=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "30+60=",
+      "expected": "90",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "5+8=",
+      "expected": "13",
+      "answer": "12",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "98+63=",
+      "expected": "161",
+      "answer": "161",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "48+33=",
+      "expected": "81",
+      "answer": "81",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "83+22=",
+      "expected": "105",
+      "answer": "105",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+9=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "30+25=",
+      "expected": "55",
+      "answer": "55",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "30+69=",
+      "expected": "99",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "4+28=",
+      "expected": "32",
+      "answer": "32",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "13+82=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "35+99=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "37+91=",
+      "expected": "128",
+      "answer": "128",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "62+87=",
+      "expected": "149",
+      "answer": "149",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "18+10=",
+      "expected": "28",
+      "answer": "28",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "76+51=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "1+82=",
+      "expected": "83",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "74+75=",
+      "expected": "149",
+      "answer": "149",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "10+48=",
+      "expected": "58",
+      "answer": "58",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "34+56=",
+      "expected": "90",
+      "answer": "90",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "21+70=",
+      "expected": "91",
+      "answer": "91",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "51+4=",
+      "expected": "55",
+      "answer": "55",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "30+89=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+70=",
+      "expected": "128",
+      "answer": "128",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "23+4=",
+      "expected": "27",
+      "answer": "30",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "32+79=",
+      "expected": "111",
+      "answer": "111",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "59+44=",
+      "expected": "103",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "53+79=",
+      "expected": "132",
+      "answer": "132",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "21+30=",
+      "expected": "51",
+      "answer": "51",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "56+3=",
+      "expected": "59",
+      "answer": "58",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "0+27=",
+      "expected": "27",
+      "answer": "27",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "43+17=",
+      "expected": "60",
+      "answer": "60",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "56+10=",
+      "expected": "66",
+      "answer": "66",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "2+74=",
+      "expected": "76",
+      "answer": "76",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "44+48=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "40+87=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "33+26=",
+      "expected": "59",
+      "answer": "60",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "12+89=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "10+62=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "95+14=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "61+39=",
+      "expected": "100",
+      "answer": "100",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "80+29=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "47+1=",
+      "expected": "48",
+      "answer": "49",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "99+18=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "11+9=",
+      "expected": "20",
+      "answer": "19",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "26+76=",
+      "expected": "102",
+      "answer": "102",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "44+71=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "47+16=",
+      "expected": "63",
+      "answer": "63",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "78+41=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "11+72=",
+      "expected": "83",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "88+96=",
+      "expected": "184",
+      "answer": "184",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "84+97=",
+      "expected": "181",
+      "answer": "181",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "15+94=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "86+33=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "29+87=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "1+67=",
+      "expected": "68",
+      "answer": "68",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "55+32=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "13+32=",
+      "expected": "45",
+      "answer": "45",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "8+64=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "81+59=",
+      "expected": "140",
+      "answer": "140",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "26+12=",
+      "expected": "38",
+      "answer": "38",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "69+71=",
+      "expected": "140",
+      "answer": "140",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "49+87=",
+      "expected": "136",
+      "answer": "136",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "70+15=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "77+35=",
+      "expected": "112",
+      "answer": "112",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "49+39=",
+      "expected": "88",
+      "answer": "88",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "22+70=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "72+44=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "51+99=",
+      "expected": "150",
+      "answer": "150",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "8+18=",
+      "expected": "26",
+      "answer": "27",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "77+3=",
+      "expected": "80",
+      "answer": "80",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "94+6=",
+      "expected": "100",
+      "answer": "99",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "87+17=",
+      "expected": "104",
+      "answer": "104",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "17+53=",
+      "expected": "70",
+      "answer": "70",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "20+41=",
+      "expected": "61",
+      "answer": "61",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "53+43=",
+      "expected": "96",
+      "answer": "96",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "93+65=",
+      "expected": "158",
+      "answer": "158",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "39+48=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "72+63=",
+      "expected": "135",
+      "answer": "135",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "12+99=",
+      "expected": "111",
+      "answer": "111",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "67+1=",
+      "expected": "68",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "67+74=",
+      "expected": "141",
+      "answer": "141",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "45+42=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "71+1=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "80+0=",
+      "expected": "80",
+      "answer": "79",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "24+63=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "62+48=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "31+52=",
+      "expected": "83",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "64+85=",
+      "expected": "149",
+      "answer": "149",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "16+98=",
+      "expected": "114",
+      "answer": "114",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "47+45=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "76+34=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+62=",
+      "expected": "118",
+      "answer": "118",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "51+82=",
+      "expected": "133",
+      "answer": "133",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "49+16=",
+      "expected": "65",
+      "answer": "65",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "77+57=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "65+20=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "29+82=",
+      "expected": "111",
+      "answer": "111",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "77+64=",
+      "expected": "141",
+      "answer": "141",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "81+52=",
+      "expected": "133",
+      "answer": "133",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "20+18=",
+      "expected": "38",
+      "answer": "38",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "28+78=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+16=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "64+86=",
+      "expected": "150",
+      "answer": "150",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "8+39=",
+      "expected": "47",
+      "answer": "47",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "10+22=",
+      "expected": "32",
+      "answer": "32",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "25+93=",
+      "expected": "118",
+      "answer": "118",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "37+45=",
+      "expected": "82",
+      "answer": "82",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "73+99=",
+      "expected": "172",
+      "answer": "172",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "92+34=",
+      "expected": "126",
+      "answer": "126",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "52+78=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "42+74=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "26+46=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "12+66=",
+      "expected": "78",
+      "answer": "78",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "9+79=",
+      "expected": "88",
+      "answer": "88",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "62+81=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "38+39=",
+      "expected": "77",
+      "answer": "77",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "81+75=",
+      "expected": "156",
+      "answer": "156",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "19+24=",
+      "expected": "43",
+      "answer": "43",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "76+88=",
+      "expected": "164",
+      "answer": "164",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "80+34=",
+      "expected": "114",
+      "answer": "114",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+38=",
+      "expected": "40",
+      "answer": "40",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "71+58=",
+      "expected": "129",
+      "answer": "129",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+8=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "22+40=",
+      "expected": "62",
+      "answer": "62",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "25+70=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "99+57=",
+      "expected": "156",
+      "answer": "156",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "51+29=",
+      "expected": "80",
+      "answer": "80",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "21+81=",
+      "expected": "102",
+      "answer": "102",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "88+31=",
+      "expected": "119",
+      "answer": "119",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "62+50=",
+      "expected": "112",
+      "answer": "112",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "52+61=",
+      "expected": "113",
+      "answer": "113",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "3+53=",
+      "expected": "56",
+      "answer": "56",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "61+37=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "26+59=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "9+58=",
+      "expected": "67",
+      "answer": "67",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "20+13=",
+      "expected": "33",
+      "answer": "33",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "82+8=",
+      "expected": "90",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "13+93=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "36+25=",
+      "expected": "61",
+      "answer": "61",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "34+60=",
+      "expected": "94",
+      "answer": "94",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "0+42=",
+      "expected": "42",
+      "answer": "42",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "45+55=",
+      "expected": "100",
+      "answer": "100",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "68+62=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "28+48=",
+      "expected": "76",
+      "answer": "76",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "70+44=",
+      "expected": "114",
+      "answer": "114",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "41+59=",
+      "expected": "100",
+      "answer": "100",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "1+15=",
+      "expected": "16",
+      "answer": "17",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "12+71=",
+      "expected": "83",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "8+38=",
+      "expected": "46",
+      "answer": "46",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "32+19=",
+      "expected": "51",
+      "answer": "51",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "46+7=",
+      "expected": "53",
+      "answer": "53",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "65+78=",
+      "expected": "143",
+      "answer": "143",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "9+22=",
+      "expected": "31",
+      "answer": "31",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "82+99=",
+      "expected": "181",
+      "answer": "181",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "29+98=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "2+50=",
+      "expected": "52",
+      "answer": "52",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "5+37=",
+      "expected": "42",
+      "answer": "42",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "18+29=",
+      "expected": "47",
+      "answer": "47",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "28+21=",
+      "expected": "49",
+      "answer": "49",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "57+49=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "61+31=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "89+9=",
+      "expected": "98",
+      "answer": "98",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "37+84=",
+      "expected": "121",
+      "answer": "121",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "53+29=",
+      "expected": "82",
+      "answer": "82",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "4+3=",
+      "expected": "7",
+      "answer": "10",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "37+56=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "58+68=",
+      "expected": "126",
+      "answer": "126",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "71+92=",
+      "expected": "163",
+      "answer": "163",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "21+24=",
+      "expected": "45",
+      "answer": "45",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "75+5=",
+      "expected": "80",
+      "answer": "80",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "30+54=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "93+93=",
+      "expected": "186",
+      "answer": "185",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": false
+    },
+    {
+      "problem": "66+68=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "86+80=",
+      "expected": "166",
+      "answer": "166",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+37=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "9+6=",
+      "expected": "15",
+      "answer": "15",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "26+81=",
+      "expected": "107",
+      "answer": "107",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+60=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "33+94=",
+      "expected": "127",
+      "answer": "127",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "0+89=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "79+78=",
+      "expected": "157",
+      "answer": "157",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "57+73=",
+      "expected": "130",
+      "answer": "130",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "88+82=",
+      "expected": "170",
+      "answer": "170",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "10+68=",
+      "expected": "78",
+      "answer": "79",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "57+48=",
+      "expected": "105",
+      "answer": "105",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "77+86=",
+      "expected": "163",
+      "answer": "163",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "46+6=",
+      "expected": "52",
+      "answer": "52",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "28+9=",
+      "expected": "37",
+      "answer": "36",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "57+87=",
+      "expected": "144",
+      "answer": "144",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "70+63=",
+      "expected": "133",
+      "answer": "133",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "24+99=",
+      "expected": "123",
+      "answer": "123",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "68+71=",
+      "expected": "139",
+      "answer": "139",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "5+22=",
+      "expected": "27",
+      "answer": "27",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "29+76=",
+      "expected": "105",
+      "answer": "105",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "89+62=",
+      "expected": "151",
+      "answer": "151",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "0+7=",
+      "expected": "7",
+      "answer": "17",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "29+10=",
+      "expected": "39",
+      "answer": "39",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "36+44=",
+      "expected": "80",
+      "answer": "80",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+74=",
+      "expected": "121",
+      "answer": "121",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "89+68=",
+      "expected": "157",
+      "answer": "157",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "96+29=",
+      "expected": "125",
+      "answer": "125",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "15+59=",
+      "expected": "74",
+      "answer": "74",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "12+80=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "11+43=",
+      "expected": "54",
+      "answer": "54",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "55+51=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+6=",
+      "expected": "62",
+      "answer": "62",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "59+13=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "89+58=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "47+81=",
+      "expected": "128",
+      "answer": "128",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "35+43=",
+      "expected": "78",
+      "answer": "78",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "18+14=",
+      "expected": "32",
+      "answer": "32",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "96+35=",
+      "expected": "131",
+      "answer": "131",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "98+98=",
+      "expected": "196",
+      "answer": "195",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": false
+    },
+    {
+      "problem": "7+29=",
+      "expected": "36",
+      "answer": "36",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "84+63=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "53+3=",
+      "expected": "56",
+      "answer": "55",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "66+92=",
+      "expected": "158",
+      "answer": "158",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "65+41=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "38+85=",
+      "expected": "123",
+      "answer": "123",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "63+41=",
+      "expected": "104",
+      "answer": "104",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "14+22=",
+      "expected": "36",
+      "answer": "36",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "97+55=",
+      "expected": "152",
+      "answer": "152",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+96=",
+      "expected": "152",
+      "answer": "152",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "14+40=",
+      "expected": "54",
+      "answer": "54",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "16+49=",
+      "expected": "65",
+      "answer": "65",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "54+29=",
+      "expected": "83",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "45+24=",
+      "expected": "69",
+      "answer": "69",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "24+22=",
+      "expected": "46",
+      "answer": "46",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "79+47=",
+      "expected": "126",
+      "answer": "126",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "20+24=",
+      "expected": "44",
+      "answer": "44",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "79+55=",
+      "expected": "134",
+      "answer": "134",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "42+33=",
+      "expected": "75",
+      "answer": "75",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "66+67=",
+      "expected": "133",
+      "answer": "133",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "27+75=",
+      "expected": "102",
+      "answer": "102",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "47+67=",
+      "expected": "114",
+      "answer": "114",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "92+10=",
+      "expected": "102",
+      "answer": "102",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "20+2=",
+      "expected": "22",
+      "answer": "22",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "37+67=",
+      "expected": "104",
+      "answer": "104",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "13+65=",
+      "expected": "78",
+      "answer": "78",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "39+70=",
+      "expected": "109",
+      "answer": "109",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+79=",
+      "expected": "137",
+      "answer": "137",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "3+80=",
+      "expected": "83",
+      "answer": "83",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "60+55=",
+      "expected": "115",
+      "answer": "115",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "55+96=",
+      "expected": "151",
+      "answer": "151",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "67+79=",
+      "expected": "146",
+      "answer": "146",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "97+5=",
+      "expected": "102",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": false
+    },
+    {
+      "problem": "55+17=",
+      "expected": "72",
+      "answer": "72",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "92+30=",
+      "expected": "122",
+      "answer": "122",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "70+97=",
+      "expected": "167",
+      "answer": "167",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "74+58=",
+      "expected": "132",
+      "answer": "132",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "13+24=",
+      "expected": "37",
+      "answer": "37",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "53+2=",
+      "expected": "55",
+      "answer": "55",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "5+19=",
+      "expected": "24",
+      "answer": "24",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "47+24=",
+      "expected": "71",
+      "answer": "71",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "67+71=",
+      "expected": "138",
+      "answer": "138",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "16+33=",
+      "expected": "49",
+      "answer": "49",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "69+54=",
+      "expected": "123",
+      "answer": "123",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "71+6=",
+      "expected": "77",
+      "answer": "76",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "24+92=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "91+2=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "51+36=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "95+89=",
+      "expected": "184",
+      "answer": "184",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "93+92=",
+      "expected": "185",
+      "answer": "185",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "85+36=",
+      "expected": "121",
+      "answer": "121",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "56+4=",
+      "expected": "60",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "97+67=",
+      "expected": "164",
+      "answer": "164",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "50+71=",
+      "expected": "121",
+      "answer": "121",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+86=",
+      "expected": "144",
+      "answer": "144",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "30+65=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "9+36=",
+      "expected": "45",
+      "answer": "45",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "56+91=",
+      "expected": "147",
+      "answer": "147",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "92+24=",
+      "expected": "116",
+      "answer": "116",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "54+11=",
+      "expected": "65",
+      "answer": "65",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "90+32=",
+      "expected": "122",
+      "answer": "122",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "50+4=",
+      "expected": "54",
+      "answer": "54",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "57+81=",
+      "expected": "138",
+      "answer": "138",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "99+33=",
+      "expected": "132",
+      "answer": "132",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "76+73=",
+      "expected": "149",
+      "answer": "149",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "21+66=",
+      "expected": "87",
+      "answer": "87",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "15+55=",
+      "expected": "70",
+      "answer": "70",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "2+82=",
+      "expected": "84",
+      "answer": "84",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "33+77=",
+      "expected": "110",
+      "answer": "110",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "42+48=",
+      "expected": "90",
+      "answer": "90",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "46+29=",
+      "expected": "75",
+      "answer": "75",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "30+2=",
+      "expected": "32",
+      "answer": "31",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "5+44=",
+      "expected": "49",
+      "answer": "49",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "23+1=",
+      "expected": "24",
+      "answer": "33",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "85+64=",
+      "expected": "149",
+      "answer": "149",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "85+18=",
+      "expected": "103",
+      "answer": "103",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "83+6=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "46+44=",
+      "expected": "90",
+      "answer": "90",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "45+72=",
+      "expected": "117",
+      "answer": "117",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "38+43=",
+      "expected": "81",
+      "answer": "81",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "77+8=",
+      "expected": "85",
+      "answer": "85",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "52+6=",
+      "expected": "58",
+      "answer": "59",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "42+50=",
+      "expected": "92",
+      "answer": "92",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "68+29=",
+      "expected": "97",
+      "answer": "97",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "83+10=",
+      "expected": "93",
+      "answer": "93",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "80+80=",
+      "expected": "160",
+      "answer": "160",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "99+77=",
+      "expected": "176",
+      "answer": "176",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "31+69=",
+      "expected": "100",
+      "answer": "100",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "92+60=",
+      "expected": "152",
+      "answer": "152",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "86+9=",
+      "expected": "95",
+      "answer": "94",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": false
+    },
+    {
+      "problem": "61+28=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "14+99=",
+      "expected": "113",
+      "answer": "113",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "7+73=",
+      "expected": "80",
+      "answer": "80",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "5+20=",
+      "expected": "25",
+      "answer": "25",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "55+40=",
+      "expected": "95",
+      "answer": "95",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "70+3=",
+      "expected": "73",
+      "answer": "73",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "6+19=",
+      "expected": "25",
+      "answer": "25",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "0+66=",
+      "expected": "66",
+      "answer": "66",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "93+46=",
+      "expected": "139",
+      "answer": "139",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "46+43=",
+      "expected": "89",
+      "answer": "89",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 3,
+      "correct": true
+    },
+    {
+      "problem": "70+31=",
+      "expected": "101",
+      "answer": "101",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    },
+    {
+      "problem": "58+48=",
+      "expected": "106",
+      "answer": "106",
+      "eos_reached": true,
+      "stop_reason": "eos",
+      "generated_tokens": 4,
+      "correct": true
+    }
+  ]
+}
